@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-02T11:50:29.232Z",
+  "updatedAt": "2027-01-02T11:50:47.577Z",
   "announcements": [
+    {
+      "id": "bf62bdac-9032-41aa-bc92-630ed24d22ac",
+      "status": "published",
+      "tag": "公告",
+      "tagTextColor": "#b9d4ae",
+      "tagBackgroundColor": "#304833",
+      "title": "🎄 薑餅人套裝上架",
+      "summary": "🍪 薑餅帽、玩偶背包、棉花糖鮮奶油，一套三件可分開搭配，點券商店販售中。",
+      "contentHtml": "<div>🎄 薑餅人套裝上架</div><div><br></div><div>🍪 一套三件，可以分開搭配</div><div><br></div><div>📦 套裝內容</div><div>・👒 頭飾｜薑餅帽</div><div>・🎒 背飾｜玩偶背包</div><div>・🍦 副手｜棉花糖鮮奶油</div><div><br></div><div>💎 價格</div><div>整套 499 點券</div><div>一張券永久解鎖三件</div><div><br></div><div>🛒 購買方式</div><div>到遊戲內的點券商店購買，</div><div>左鍵點商品就會進入購買確認頁。</div><div><br></div><div>⚠️ 注意</div><div>每人限兌換一次，請勿重複使用。</div>",
+      "date": "2027-01-02",
+      "link": "",
+      "sortOrder": 1,
+      "updatedAt": "2027-01-02T11:50:47.161Z"
+    },
     {
       "id": "98ff5ff8-6bd6-4c81-a55e-d8ef532d6794",
       "status": "published",
@@ -13,7 +27,7 @@
       "date": "2027-01-02",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.893Z"
+      "updatedAt": "2027-01-02T11:50:47.161Z"
     },
     {
       "id": "0a8f429b-02d2-4b86-bbc9-bda2f612b1cc",
@@ -27,7 +41,7 @@
       "date": "2026-12-28",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.893Z"
+      "updatedAt": "2027-01-02T11:50:47.161Z"
     },
     {
       "id": "de8a4718-b1b2-41a0-8ca3-09fdfd63a5e7",
@@ -41,7 +55,7 @@
       "date": "2026-12-28",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.894Z"
+      "updatedAt": "2027-01-02T11:50:47.162Z"
     },
     {
       "id": "991a17c9-576b-4e8f-9991-435e8c0d5f2e",
@@ -55,7 +69,7 @@
       "date": "2026-11-24",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.894Z"
+      "updatedAt": "2027-01-02T11:50:47.162Z"
     },
     {
       "id": "686b8180-20af-48f1-a2dc-11e53a302cbb",
@@ -69,7 +83,7 @@
       "date": "2026-11-09",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.894Z"
+      "updatedAt": "2027-01-02T11:50:47.162Z"
     },
     {
       "id": "4bfb20c4-9902-4847-9934-16ca074a46e4",
@@ -83,7 +97,7 @@
       "date": "2026-10-29",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.894Z"
+      "updatedAt": "2027-01-02T11:50:47.162Z"
     },
     {
       "id": "143a5d7c-8812-4367-9e9e-3bca96a039e4",
@@ -97,7 +111,7 @@
       "date": "2026-10-29",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.894Z"
+      "updatedAt": "2027-01-02T11:50:47.162Z"
     },
     {
       "id": "7ce2eb2a-d51f-4d53-909f-dd1fff4d8287",
@@ -111,7 +125,7 @@
       "date": "2026-10-28",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.162Z"
     },
     {
       "id": "eada0347-f5a5-4a9f-a12a-eae816e96dd8",
@@ -125,7 +139,7 @@
       "date": "2026-10-22",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "c4b26011-10f1-4376-889e-a525df3eadce",
@@ -139,7 +153,7 @@
       "date": "2026-10-21",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "7faaab84-ea46-4301-a973-84e3f2c5d348",
@@ -153,7 +167,7 @@
       "date": "2026-10-14",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "a8f9b8cc-b38a-41f0-a5d5-795659053d30",
@@ -167,7 +181,7 @@
       "date": "2026-10-09",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "6b08c415-feed-43be-8751-b2e8380c8fe7",
@@ -181,7 +195,7 @@
       "date": "2026-10-08",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "f1d1ec42-c46c-4bad-a086-c28acf3a35d6",
@@ -195,7 +209,7 @@
       "date": "2026-10-05",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.895Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "81beb1e1-5f8b-4816-bbff-5c69af6c8545",
@@ -209,7 +223,7 @@
       "date": "2026-10-05",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "06fe9f27-980f-4a2f-88c0-c4da72c3e02e",
@@ -223,7 +237,7 @@
       "date": "2026-09-27",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "42495840-162f-4aef-85e5-1069aa529924",
@@ -237,7 +251,7 @@
       "date": "2026-09-26",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "e559b67d-27d6-4b0c-88e0-afe121a14db9",
@@ -251,7 +265,7 @@
       "date": "2026-09-24",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.163Z"
     },
     {
       "id": "8cb381a9-af81-48d9-bbf3-e7a741396700",
@@ -265,7 +279,7 @@
       "date": "2026-09-23",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "a4aaf0f5-bf76-45ac-a072-fcf79f916ffb",
@@ -279,7 +293,7 @@
       "date": "2026-09-18",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "f25692aa-7ccf-4dad-bdf8-101f30477c07",
@@ -293,7 +307,7 @@
       "date": "2026-09-17",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "e053d7f2-026c-488c-a800-3509f387f245",
@@ -307,7 +321,7 @@
       "date": "2026-09-09",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "fa73fc78-bda9-4c4e-a2d3-57f1f246504c",
@@ -321,7 +335,7 @@
       "date": "2026-09-08",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "85508da5-6963-4725-8f62-0650dabcbe24",
@@ -335,7 +349,7 @@
       "date": "2026-09-06",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "2f27d87f-1d2e-45dc-8bb2-38201eaa99da",
@@ -349,7 +363,7 @@
       "date": "2026-09-06",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "c5b51d1a-6306-43ee-b4e9-1a08ee3d18c9",
@@ -363,7 +377,7 @@
       "date": "2026-09-06",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     },
     {
       "id": "69a92a5e-b1c8-468e-978d-52bd023cb9ae",
@@ -377,7 +391,7 @@
       "date": "2026-09-06",
       "link": "",
       "sortOrder": 1,
-      "updatedAt": "2027-01-02T11:50:28.896Z"
+      "updatedAt": "2027-01-02T11:50:47.164Z"
     }
   ],
   "ticker": {
